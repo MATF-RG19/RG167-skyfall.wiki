@@ -17,4 +17,4 @@ U daljoj izradi projekta sam prepravio iscrtavanje prepreke oblak, napravio jos 
 
 Nedelja 4.
 
-U nastavku izrade projekta u gornjem levom uglu napravio sam lopticu koja predstavlja mesec, jer pocetak pada treba da izgleda kao ivica atmosfere. Pored toga napravio sam i dve funkcije koje omogucavaju nasumicni izbor i pozicioniranje prepreka koje sam kreirao u prethodnoj nedelji. Takodje sam napravio i da priliko pritiska na komandu r ili R se prepreke opet nasumicno iscrtavaju.
+U nastavku izrade projekta u gornjem levom uglu napravio sam lopticu koja predstavlja mesec, jer pocetak pada treba da izgleda kao ivica atmosfere. Pored toga napravio sam i dve funkcije koje omogucavaju nasumicni izbor i pozicioniranje prepreka koje sam kreirao u prethodnoj nedelji. Takodje sam napravio i da prilikom pritiska na komandu r ili R se prepreke opet nasumicno iscrtavaju.
