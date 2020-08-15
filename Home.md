@@ -13,7 +13,7 @@ Ovo je pocetni screenshot, druga dva screenshota iz Nedelje 2 se mogu naci u fol
 
 Nedelja 3.
 
-U daljoj izradi projekta sam prepravio iscrtavanje prepreke oblak, napravio jos jednu prepreku koja predstavlja ufo i napravio funckiju za iscrtavanje aviona. Pored toga, napravio sam da loptica prvo krece sa vrha ekrana ali da se nakon par sekundi postavi malo iznad koordinatno pocetka. Omogucio sam da se na komandu r ili R ponovo sve vrati na pocetak, kamera, boja pozadine, loptica.
+U daljoj izradi projekta sam prepravio iscrtavanje prepreke oblak, napravio jos jednu prepreku koja predstavlja ufo i napravio funckiju za iscrtavanje aviona. Pored toga, napravio sam da loptica prvo krece sa vrha ekrana ali da se nakon par sekundi postavi malo iznad koordinatno pocetka. Omogucio sam da se na komandu r ili R ponovo sve vrati na pocetak, kamera, boja pozadine, loptica. Takodje u gordnjem desnom uglu sam napravio ispis koji objasnjava sta se radi sa kojom komandom
 
 Nedelja 4.
 
