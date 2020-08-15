@@ -15,6 +15,14 @@ Nedelja 3.
 
 U daljoj izradi projekta sam prepravio iscrtavanje prepreke oblak, napravio jos jednu prepreku koja predstavlja ufo i napravio funckiju za iscrtavanje aviona. Pored toga, napravio sam da loptica prvo krece sa vrha ekrana ali da se nakon par sekundi postavi malo iznad koordinatnog pocetka gde ostaje u nastavku igre. Omogucio sam da se na komandu r ili R ponovo sve vrati na pocetak, kamera, boja pozadine, loptica. Takodje u gordnjem desnom uglu sam napravio ispis koji objasnjava sta se radi sa kojom komandom
 
+![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja3.png)
+
 Nedelja 4.
 
 U nastavku izrade projekta u gornjem levom uglu napravio sam lopticu koja predstavlja mesec, jer pocetak pada treba da izgleda kao ivica atmosfere. Pored toga napravio sam i dve funkcije koje omogucavaju nasumicni izbor i pozicioniranje prepreka koje sam kreirao u prethodnoj nedelji. Takodje sam napravio i da prilikom pritiska na komandu r ili R se prepreke opet nasumicno iscrtavaju.
+
+![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja4_1.png)
+
+![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja4_2.png)
+
+![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja4_3.png)
