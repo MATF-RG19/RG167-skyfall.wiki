@@ -10,3 +10,11 @@ U nastavku izrade projekta prvo sam napravio koordinatni sistem radi lakseg orje
 
 ![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja2_1.png)
 Ovo je pocetni screenshot, druga dva screenshota iz Nedelje 2 se mogu naci u folderu "izgleda projekta".
+
+Nedelja 3.
+
+U daljoj izradi projekta sam prepravio iscrtavanje prepreke oblak, napravio jos jednu prepreku koja predstavlja ufo i napravio funckiju za iscrtavanje aviona. Pored toga, napravio sam da loptica prvo krece sa vrha ekrana ali da se nakon par sekundi postavi malo iznad koordinatno pocetka. Omogucio sam da se na komandu r ili R ponovo sve vrati na pocetak, kamera, boja pozadine, loptica.
+
+Nedelja 4.
+
+U nastavku izrade projekta u gornjem levom uglu napravio sam lopticu koja predstavlja mesec, jer pocetak pada treba da izgleda kao ivica atmosfere. Pored toga napravio sam i dve funkcije koje omogucavaju nasumicni izbor i pozicioniranje prepreka koje sam kreirao u prethodnoj nedelji. Takodje sam napravio i da priliko pritiska na komandu r ili R se prepreke opet nasumicno iscrtavaju.
