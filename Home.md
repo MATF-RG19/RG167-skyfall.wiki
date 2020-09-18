@@ -35,9 +35,9 @@ U nastavku izrade projekta obradjivao sam teskture. Napravio sam teksturu koja s
 
 ![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja5_2.png)
 
-![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja5_3.png)
-
 NAPOMENA: Tesktura pocetnog ekrana iz nekog razloga, pri koriscenju bilo kog konvertora gubi boju i izgleda ovako sivo, tako da pogledati kako treba da izgleda na slici.
+
+![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja5_3.png)
 
 Nedelja 6.
 
