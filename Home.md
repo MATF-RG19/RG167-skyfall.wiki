@@ -26,3 +26,17 @@ U nastavku izrade projekta u gornjem levom uglu napravio sam lopticu koja predst
 ![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja4_2.png)
 
 ![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja4_3.png)
+
+Nedelja 5.
+
+U nastavku izrade projekta obradjivao sam teskture. Napravio sam teksturu koja se nalazi na pocetnom ekranu pri pokretanju igrice ili pri resetovanju igrice. Odmah iza nje, pozicionirana je tekstura koja ce se pomerati zajedno sa coveculjkom i pratiti tok igre koja izgleda i predstavlja nebo kojim coveculjak pada.
+
+![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja5-6_1.png)
+
+![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja5-6_2.png)
+
+Nedelja 6.
+
+Za kraj, obradjena je varijanta u kojoj moze da se izgubi. Napravljena je funkcija kolizije koja u situaciji kada se coveculjak i oblak ili ufo dodirnu, prekida igru i izbacuje igracu game_over teskturu. U tom slucaju potrebno je pritisnuti dugme za restartovanje igre('r' ili 'R') kako biste se vratili na pocetni ekran i ponovo pokrenuli igru, a moguce je i gasenje igrice pritiskom na tester 'ESC'.
+
+![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja5-6_3.png)
