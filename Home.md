@@ -35,6 +35,8 @@ U nastavku izrade projekta obradjivao sam teskture. Napravio sam teksturu koja s
 
 ![](https://github.com/MATF-RG19/RG167-skyfall/blob/master/Izgled%20projekta/Nedelja5-6_2.png)
 
+NAPOMENA: Tesktura pocetnog ekrana iz nekog razloga, pri koriscenju bilo kog konvertora gubi boju i izgleda ovako sivo, tako da pogledati kako treba da izgleda na slici.
+
 Nedelja 6.
 
 Za kraj, obradjena je varijanta u kojoj moze da se izgubi. Napravljena je funkcija kolizije koja u situaciji kada se coveculjak i oblak ili ufo dodirnu, prekida igru i izbacuje igracu game_over teskturu. U tom slucaju potrebno je pritisnuti dugme za restartovanje igre('r' ili 'R') kako biste se vratili na pocetni ekran i ponovo pokrenuli igru, a moguce je i gasenje igrice pritiskom na tester 'ESC'.
